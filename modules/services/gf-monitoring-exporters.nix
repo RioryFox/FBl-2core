@@ -46,7 +46,7 @@ in
             labels.router = "FBL-GW01-Speedester";
           }
           {
-            targets = [ familiGateway ];
+            targets = [ familyGateway ];
             labels.router = "NETAC (Netis N6)";
           }
         ];
