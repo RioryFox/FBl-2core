@@ -9,7 +9,7 @@
       extraPkgs = p: [
         p.libepoxy #for FlClashX
         p.libayatana-appindicator
-        p.libayatana-appindicator
+        p.libayatana-indicator
         p.ayatana-ido
       ];
     };
