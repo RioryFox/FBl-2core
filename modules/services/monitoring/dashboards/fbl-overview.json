@@ -1406,7 +1406,7 @@
         "type": "prometheus",
         "uid": "fbl-prometheus"
       },
-      "description": "Current node_exporter scrape status for every active FBL host: Cr01MS-32, iHF02T-6, GF01WS-16 and iVN01T-2.",
+      "description": "Node exporter scrape status for FBL hosts and IPv4 ICMP reachability of the three LAN/upstream routers, measured from Cr01. Router DOWN means an unsuccessful ICMP probe; UNKNOWN means a failed/missing probe while its scrape target is known.",
       "fieldConfig": {
         "defaults": {
           "color": {
@@ -1424,6 +1424,11 @@
                   "color": "green",
                   "index": 1,
                   "text": "UP"
+                },
+                "-1": {
+                  "color": "gray",
+                  "index": 2,
+                  "text": "UNKNOWN"
                 }
               },
               "type": "value"
@@ -1433,8 +1438,12 @@
             "mode": "absolute",
             "steps": [
               {
-                "color": "red",
+                "color": "gray",
                 "value": null
+              },
+              {
+                "color": "red",
+                "value": 0
               },
               {
                 "color": "green",
@@ -1446,10 +1455,10 @@
         "overrides": []
       },
       "gridPos": {
-        "h": 5,
+        "h": 10,
         "w": 24,
         "x": 0,
-        "y": 53
+        "y": 65
       },
       "id": 21,
       "options": {
@@ -1474,6 +1483,14 @@
           "legendFormat": "{{job}}",
           "range": true,
           "refId": "A"
+        },
+        {
+          "editorMode": "code",
+          "expr": "(probe_success{job=\"lan-router-icmp\"} and on (job, instance) (up{job=\"lan-router-icmp\"} == 1)) or on (job, instance) (up{job=\"lan-router-icmp\"} * 0 - 1)",
+          "legendFormat": "{{router}} ({{instance}})",
+          "instant": true,
+          "range": false,
+          "refId": "B"
         }
       ],
       "title": "Host availability",

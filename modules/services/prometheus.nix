@@ -137,6 +137,28 @@ in
         relabel_configs = blackboxRelabel;
       }
       {
+        job_name = "lan-router-icmp";
+        scrape_interval = "30s";
+        scrape_timeout = "10s";
+        metrics_path = "/probe";
+        params.module = [ "icmp_ip4" ];
+        static_configs = [
+          {
+            targets = [ config.fbl.network.lan.gateway ];
+            labels.router = "FBL-RTR01-hEXS";
+          }
+          {
+            targets = [ upstreamDns ];
+            labels.router = "FBL-GW01-Speedster";
+          }
+          {
+            targets = [ familyGateway ];
+            labels.router = "NETAC (Netis N6)";
+          }
+        ];
+        relabel_configs = blackboxRelabel;
+      }
+      {
         job_name = "external-icmp";
         scrape_interval = "30s";
         scrape_timeout = "10s";
