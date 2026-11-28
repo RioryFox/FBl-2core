@@ -1,0 +1,14 @@
+{ pkgs, ... }:
+
+{
+  programs.appimage = {
+    enable = true;
+    binfmt = true;
+
+    package = pkgs.appimage-run.override {
+      extraPkgs = p: [
+        p.libepoxy #for FlClashX
+      ];
+    };
+  };
+}

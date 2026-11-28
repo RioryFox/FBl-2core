@@ -33,6 +33,7 @@ in {
     ../../modules/programs/vscodium.nix
     ../../modules/programs/steam.nix
     ../../modules/programs/amnezia-vpn.nix
+    ../../modules/programs/appimage.nix
 
     ../../modules/services/yggdrasil.nix
     ../../modules/services/unbound.nix
@@ -76,14 +77,14 @@ in {
       tmpfsSize = "30%";
     };
 
-    binfmt.registrations.appimage = {
-      wrapInterpreterInShell = false;
-      interpreter = "${pkgs.appimage-run}/bin/appimage-run";
-      recognitionType = "magic";
-      offset = 0;
-      mask = ''\xff\xff\xff\xff\x00\x00\x00\x00\xff\xff\xff'';
-      magicOrExtension = ''\x7fELF....AI\x02'';
-    };
+    # binfmt.registrations.appimage = {
+    #   wrapInterpreterInShell = false;
+    #   interpreter = "${pkgs.appimage-run}/bin/appimage-run";
+    #   recognitionType = "magic";
+    #   offset = 0;
+    #   mask = ''\xff\xff\xff\xff\x00\x00\x00\x00\xff\xff\xff'';
+    #   magicOrExtension = ''\x7fELF....AI\x02'';
+    # };
 
     plymouth.enable = true;
   };
