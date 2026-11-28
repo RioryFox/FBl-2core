@@ -162,7 +162,7 @@
     yad
     yazi
     xdg-user-dirs
-    yt-dlp
+    (yt-dlp.override { jsRuntime = pkgs.quickjs; })
 
     #inputs.quickshell.packages.${pkgs.stdenv.hostPlatform.system}.default
     inputs.ags.packages.${pkgs.stdenv.hostPlatform.system}.default

@@ -58,7 +58,7 @@ in {
         goofcord
         discord
         libreoffice
-        ani-cli
+        (pkgs.ani-cli.override { yt-dlp = pkgs.yt-dlp.override { jsRuntime = pkgs.quickjs; }; })
         shotcut
         traceroute
         rclone
