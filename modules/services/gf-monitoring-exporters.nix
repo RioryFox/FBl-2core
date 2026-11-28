@@ -4,6 +4,8 @@ let
   prometheusPort = config.fbl.ports.tcp.prometheus;
   nodePort = config.fbl.ports.tcp.prometheusExporters;
   monitoringHost = config.fbl.network.hosts.cr01;
+  familyGateway = config.fbl.network.upstream.familyGateway;
+  upstreamDns = config.fbl.network.upstream.dns;
 in
 {
   services.prometheus = {
