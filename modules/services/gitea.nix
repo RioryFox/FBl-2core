@@ -19,7 +19,7 @@ in
       server = {
         HTTP_ADDR = address;
         HTTP_PORT = port;
-        DOMAIN = address;
+        #DOMAIN = address;
         ROOT_URL = "http://${address}:${toString port}/";
 
         # Keep Git transport isolated from Cr01 system OpenSSH: Gitea owns a

@@ -83,7 +83,7 @@
     # Applications and desktop utilities
     power-profiles-daemon
     loupe
-    appimage-run
+    #appimage-run
     bc
     brightnessctl
     (btop.override {
