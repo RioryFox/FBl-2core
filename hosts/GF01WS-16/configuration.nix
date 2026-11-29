@@ -32,8 +32,10 @@ in {
 
     ../../modules/programs/vscodium.nix
     ../../modules/programs/steam.nix
-    ../../modules/programs/amnezia-vpn.nix
+    #../../modules/programs/amnezia-vpn.nix
+    ../../modules/programs/throne.nix
     ../../modules/programs/appimage.nix
+
 
     ../../modules/services/yggdrasil.nix
     ../../modules/services/unbound.nix

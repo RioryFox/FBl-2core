@@ -51,7 +51,7 @@ let
     qbittorrent
     #dillo
     browsh
-    flclash
+    #flclash
   ];
 
 in {
