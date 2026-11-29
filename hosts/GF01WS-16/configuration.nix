@@ -32,7 +32,7 @@ in {
 
     ../../modules/programs/vscodium.nix
     ../../modules/programs/steam.nix
-    #../../modules/programs/amnezia-vpn.nix
+    ../../modules/programs/amnezia-vpn.nix
     ../../modules/programs/throne.nix
     ../../modules/programs/appimage.nix
 
@@ -41,6 +41,7 @@ in {
     ../../modules/services/unbound.nix
     ../../modules/services/gf-monitoring-exporters.nix
     ../../modules/services/zapret2.nix
+    ../../modules/services/v2ray.nix
     #../../modules/services/cloudflare-warp.nix
 
     ./pkgs/yt-dlp.nix
