@@ -34,6 +34,7 @@ in
     ../../modules/services/nextcloud.nix
     ../../modules/services/jellyfin.nix
     ../../modules/services/qbittorrent.nix
+    ../../modules/services/v2ray.nix
     ../../modules/services/metube.nix
     ../../modules/services/zapret2.nix
     ../../modules/services/unbound.nix
