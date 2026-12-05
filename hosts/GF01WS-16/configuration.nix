@@ -132,6 +132,7 @@ in {
   networking.nameservers = [ 
     config.fbl.network.hosts.cr01
     "127.0.0.1"
+    "9.9.9.9"
   ];
   networking.firewall.interfaces.${lanInterface}.allowedTCPPorts =
     if config.services.openssh.enable
