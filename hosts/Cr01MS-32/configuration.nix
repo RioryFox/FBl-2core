@@ -98,6 +98,7 @@ in
   };
   networking.nameservers = [ 
     "127.0.0.1"
+    "9.9.9.9"
    ];
   networking.firewall.interfaces.${lanInterface}.allowedTCPPorts =
     if config.services.openssh.enable
