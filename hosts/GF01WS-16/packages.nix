@@ -43,7 +43,6 @@ let
   stablePackages = with pkgs; [
     mpvpaper
     git
-    k3b
     rclone
     python3
     xauth

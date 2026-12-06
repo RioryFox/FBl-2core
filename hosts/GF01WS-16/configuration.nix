@@ -35,6 +35,7 @@ in {
     ../../modules/programs/amnezia-vpn.nix
     ../../modules/programs/throne.nix
     ../../modules/programs/appimage.nix
+    ../../modules/programs/k3b.nix
 
 
     ../../modules/services/yggdrasil.nix
