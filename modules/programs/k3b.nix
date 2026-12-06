@@ -1,11 +1,11 @@
 { pkgs, ... }:
 
 {
-  programs.k3 = {
+  programs.k3b = {
     enable = true;  
   };
 
-  enviroment.systemPackages = with pkgs; [
+  environment.systemPackages = with pkgs; [
     xorriso
     dvdplusrwtools
   ];
