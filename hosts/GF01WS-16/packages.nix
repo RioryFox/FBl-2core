@@ -43,6 +43,7 @@ let
   stablePackages = with pkgs; [
     mpvpaper
     git
+    brasero
     rclone
     python3
     xauth
