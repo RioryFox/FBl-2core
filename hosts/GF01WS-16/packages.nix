@@ -50,6 +50,7 @@ let
     python-packages
     convertx
     qbittorrent
+    flatpak
     #dillo
     browsh
     #flclash
