@@ -82,6 +82,14 @@ in
     SUBSYSTEM=="usb", ATTR{idVendor}=="0bda", ATTR{idProduct}=="b812", GROUP="kvm"
   '';
 
+  services.displayManager = {
+    autologin = {
+      enable = true;
+      user = "homefox";
+    };
+    defaultSession = "home+fluxbox";
+  };
+
   networking.useDHCP = false;
   networking.interfaces.${lanInterface} = {
     useDHCP = false;
