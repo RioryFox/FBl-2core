@@ -83,7 +83,7 @@ in
   '';
 
   services.displayManager = {
-    autologin = {
+    autoLogin = {
       enable = true;
       user = "homefox";
     };
