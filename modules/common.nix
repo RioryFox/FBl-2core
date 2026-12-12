@@ -26,6 +26,7 @@
   };
 
   nix.settings.experimental-features = [ "nix-command" "flakes" ];
+  nix.package = pkgs.nixVersions.stable;
 
   environment.systemPackages = with pkgs; [
     cmatrix
@@ -39,6 +40,7 @@
     mc
     yazi
     nmap
+    knot-dns
     rclone
     restic
     rsync
