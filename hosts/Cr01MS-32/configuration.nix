@@ -90,6 +90,15 @@ in
     defaultSession = "none+fluxbox";
   };
 
+  services.xserver.displayManager.sessionCommands = ''
+    if [ "$USER" = "homefox" ]; then
+      (
+        sleep 5
+        ${pkgs.steam}/bin/steam -silent
+      ) >> "$HOME/steam-autostart.log" 2>&1
+    fi
+  '';  
+
   networking.useDHCP = false;
   networking.interfaces.${lanInterface} = {
     useDHCP = false;
