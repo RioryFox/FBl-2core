@@ -7,7 +7,7 @@
 }: {
   imports = [
     ../../overlays.nix
-    ./quickshell.nix
+    #./quickshell.nix
     ./packages.nix
     ./fonts.nix
     ./portals.nix
