@@ -9,7 +9,7 @@ let
   nextcloudConfig = "${nextcloudData}/config";
   cloudExternal02 = "${cloudMount02}/nextcloud-external";
   movies = "${cloudMount02}/Movies";
-  adminPassFile = "/var/lib/fbl-secrets/nextcloud-admin-pass";
+  #adminPassFile = "/var/lib/fbl-secrets/nextcloud-admin-pass";
   address = config.fbl.network.hosts.cr01;
   familyGateway = config.fbl.network.upstream.familyGateway;
   port = config.fbl.ports.tcp.nextcloud;
@@ -71,7 +71,7 @@ in
     config = {
       dbtype = "pgsql";
       adminuser = "riory";
-      adminpassFile = adminPassFile;
+      #adminpassFile = adminPassFile;
     };
 
     settings = {
