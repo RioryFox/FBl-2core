@@ -70,7 +70,7 @@ in
 
     config = {
       dbtype = "pgsql";
-      adminuser = "riory";
+      #adminuser = "riory";
       #adminpassFile = adminPassFile;
     };
 
