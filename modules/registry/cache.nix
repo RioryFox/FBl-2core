@@ -66,10 +66,10 @@ in
       ] ++ cfg.extraTrustedPublicKeys);
       experimental-features = ["nix-command" "flakes"];
       fallback = true;
-      connect-timeout = 2;
-      download-attempts = 2;
-      stalled-download-timeout = 360;
-      narinfo-cache-negative-ttl = 3600;
+      connect-timeout = 5;
+      filetransfer-retry-attempts = 2;
+      stalled-download-timeout = 30;
+      narinfo-cache-negative-ttl = 300;
     };
   };
 }

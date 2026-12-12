@@ -17,10 +17,10 @@ let
     else throw "Unsupported FBL host for zapret2";
 
 in {
-  imports = [
-    (inputs.nixpkgsUnstable.outPath
-      + "/nixos/modules/services/networking/zapret2.nix")
-  ];
+  #imports = [
+  #  (inputs.nixpkgsUnstable.outPath
+  #    + "/nixos/modules/services/networking/zapret2.nix")
+  #];
 
   networking.nftables.enable = true;
   documentation.nixos.checkRedirects = false;

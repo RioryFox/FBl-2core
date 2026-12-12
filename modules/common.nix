@@ -118,6 +118,7 @@
   
   # Temporary workaround for Nixpkgs #580269 it is a bag?
   # Remove after the fix reaches nixos-26.05 but i got a troubles with now pkgs
+  # RF - i am switching to 26.11 at 12.12.2026
   nixpkgs.overlays = [
     (final: prev: {
       pythonPackagesExtensions =

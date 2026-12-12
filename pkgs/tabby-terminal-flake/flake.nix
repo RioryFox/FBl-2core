@@ -17,7 +17,7 @@
             url = "https://github.com/Eugeny/tabby/releases/download/v${version}/tabby-${version}-linux-x64.AppImage";
             hash = "sha256-DKXcAV/l7nhA8rIGhkzDfFL3w2t6c06GU6Oa6KV23O8=";
           };
-          appimageContents = pkgs.appimageTools.extractType2 {
+          appimageContents = pkgs.appimageTools.extract {
             inherit pname version src;
           };
         in {

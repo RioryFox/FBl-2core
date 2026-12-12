@@ -123,7 +123,7 @@
     gnumake
     grim
     grimblast
-    gtk-engine-murrine
+    #gtk-engine-murrine
     inxi
     imagemagick
     killall
@@ -191,7 +191,7 @@
     tldr
     tuptime
     ugrep
-    unrar
+    #unrar
     v4l-utils
     obs-studio
     zoxide
