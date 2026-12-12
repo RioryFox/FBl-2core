@@ -37,7 +37,7 @@ with pkgs;
   bruteforce-luks
   brutespray
   bully
-  burpsuite
+  #burpsuite
   cadaver
   ##caido
   # cameradar

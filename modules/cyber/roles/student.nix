@@ -4,7 +4,7 @@ with pkgs;
 [
   aircrack-ng
   binwalk
-  burpsuite
+  #burpsuite
   cewl
   crunch
   dirb

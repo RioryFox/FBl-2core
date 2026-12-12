@@ -10,7 +10,7 @@ with pkgs;
   assetfinder
   boofuzz
   brakeman
-  burpsuite
+  #burpsuite
   ##caido
   cantoolz
   chipsec

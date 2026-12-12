@@ -6,8 +6,8 @@ with pkgs;
   amass
   arjun
   assetfinder
-  burpsuite
-  ##caido
+  #burpsuite
+  #caido
   cewl
   chaos
   commix

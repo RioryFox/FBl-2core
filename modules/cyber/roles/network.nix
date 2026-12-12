@@ -18,7 +18,7 @@ with pkgs;
   bettercap
   bind
   bully
-  burpsuite
+  #burpsuite
   cadaver
   ##caido
   chisel
