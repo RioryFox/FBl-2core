@@ -87,7 +87,7 @@ in
       enable = true;
       user = "homefox";
     };
-    defaultSession = "home+fluxbox";
+    defaultSession = "nome+fluxbox";
   };
 
   networking.useDHCP = false;
