@@ -28,7 +28,7 @@
       };
       publicDns = lib.mkOption {
         type = lib.types.str;
-        default = "1.1.1.1";
+        default = "9.9.9.9";
       };
     };
 
