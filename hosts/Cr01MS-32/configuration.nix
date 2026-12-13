@@ -37,6 +37,7 @@ in
     ../../modules/services/metube.nix
     ../../modules/services/zapret2.nix
     ../../modules/services/unbound.nix
+    ../../modules/services/dnscrypt-proxy.nix
     ../../modules/services/gitea.nix
     ../../modules/services/searxng.nix
     

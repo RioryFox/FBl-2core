@@ -9,6 +9,7 @@ in
     enable = true;
     settings = {
       server = {
+        do-not-query-localhost = false;
         interface = [ "127.0.0.1" ]
           ++ lib.optionals isCr01 [ "${config.fbl.network.hosts.cr01}" ]
           ++ lib.optional ipv6 "::1";
@@ -22,7 +23,8 @@ in
       forward-zone = [
         {
           name = ".";
-          forward-tls-upstream = true;
+          forward-tls-upstream = false;
+          forward-first = false;
           forward-addr = [
             #cloudflare-dns.com
             #"1.1.1.1" #@853#cloudflare-dns.com" # without DoT - [homefox@Cr01MS-32:~/FBl-2core]$ dig @1.1.1.1 query yt3.ggpht.com +short  give fake ip adress 188.186.154.88
@@ -31,11 +33,8 @@ in
             #"8.8.4.4" #@853#dns.google"
             #"8.8.8.8" #@853#dns.google"
             #dns.quad.net
-            "9.9.9.9@853#dns.quad9.net"
-            "149.112.112.112@853#dns.quad9.net"
-            #common.det.dns.yandex.net
-            #"77.88.8.1" #@853#common.dot.dns.yandex.net" [homefox@Cr01MS-32:~/FBl-2core]$ dig @77.88.8.1 query yt3.ggpht.com +short give fake IP adress 188.186.154.88
-            #"77.88.8.2" #@853#safe.dot.dns.yandex.net"
+            #"9.9.9.9@853#dns.quad9.net"
+            #"149.112.112.112@853#dns.quad9.net"
           ];
         }
       ];
