@@ -3,7 +3,7 @@
 {
   services.dnscrypt-proxy = {
     enable = true;
-    upstreamDefault = false;
+    upstreamDefaults = false;
 
     settings = {
       listen_addresses = [ "127.0.0.1:5300" ];
