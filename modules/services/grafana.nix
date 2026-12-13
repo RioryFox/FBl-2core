@@ -12,7 +12,7 @@ in
     enable = true;
     declarativePlugins = with pkgs.grafanaPlugins; [ 
       prometheus
-    ]
+    ];
     settings = {
       server = {
         http_addr = address;
