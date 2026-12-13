@@ -95,7 +95,7 @@ in
       (
         sleep 5
         ${pkgs.steam}/bin/steam -silent
-      ) >> "$HOME/steam-autostart.log" 2>&1
+      ) >> "$HOME/steam-autostart.log" 2>&1 &
     fi
   '';  
 
