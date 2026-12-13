@@ -68,7 +68,7 @@ in
       fallback = true;
       connect-timeout = 5;
       filetransfer-retry-attempts = 2;
-      stalled-download-timeout = 30;
+      stalled-download-timeout = 5;
       narinfo-cache-negative-ttl = 300;
     };
   };
