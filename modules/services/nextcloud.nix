@@ -52,7 +52,7 @@ in
     '';
   };
 
-  services.postgresql.package = pkgs.postgresql_18;
+  #services.postgresql.package = pkgs.postgresql_18;
 
   services.nextcloud = {
     enable = true;
