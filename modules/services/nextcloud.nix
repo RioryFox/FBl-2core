@@ -52,11 +52,11 @@ in
     '';
   };
 
-  services.postgresql.package = pkgs.postgresql_17;
+  services.postgresql.package = pkgs.postgresql_18;
 
   services.nextcloud = {
     enable = true;
-    package = pkgs.nextcloud33;
+    package = pkgs.nextcloud34;
     hostName = address;
     datadir = nextcloudData;
     database.createLocally = true;
