@@ -26,6 +26,7 @@ in
     ../../modules/services/suricata.nix
     #../../modules/services/comfyui.nix
     ../../modules/services/authentik.nix
+    ../../modules/services/fail2ban.nix
     ../../modules/services/cr-monitoring-exporters.nix
     ../../modules/services/prometheus.nix
     ../../modules/services/network-diagnostics.nix
