@@ -52,11 +52,11 @@ in
     '';
   };
 
-  services.postgresql.package = pkgs.postgresql_18;
+  services.postgresql.package = pkgs.postgresql_17; #need to upgrade to 18 or hier
 
   services.nextcloud = {
     enable = true;
-    package = pkgs.nextcloud33;
+    package = pkgs.nextcloud33; #need to upgrade to 34 or hier
     hostName = address;
     datadir = nextcloudData;
     database.createLocally = true;
