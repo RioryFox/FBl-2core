@@ -56,7 +56,7 @@ in
 
   services.nextcloud = {
     enable = true;
-    package = pkgs.nextcloud34;
+    package = pkgs.nextcloud33;
     hostName = address;
     datadir = nextcloudData;
     database.createLocally = true;
