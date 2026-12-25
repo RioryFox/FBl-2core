@@ -1,14 +1,10 @@
-{ ... }:
+{ pkgs, ... }:
 
 {
-  programs.mangohud = {
-    enable = true;
+  environment.systemPackages = [ pkgs.mangohud ];
 
-    enableSessionWide = true;
-
-    settings = {
-      fps_limit = 120;
-      fps_limit_method = "late";
-    };
+  environment.sessionVariables = {
+    MANGOHUD = "1";
+    MANGOHUD_CONFIG = "fps_limit=120,fps_limit_method=late";
   };
 }

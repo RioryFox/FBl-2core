@@ -35,7 +35,6 @@ in {
     ../../modules/programs/throne.nix
     ../../modules/programs/appimage.nix
     ../../modules/programs/k3b.nix
-    ../../modules/programs/mangphud.nix
 
 
     ../../modules/services/yggdrasil.nix
