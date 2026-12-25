@@ -2,7 +2,7 @@
 
 {
   services.dnscrypt-proxy = {
-    enable = true;
+    enable = false;
     upstreamDefaults = false;
 
     settings = {
