@@ -16,7 +16,6 @@ in {
     ./hardware-configuration.nix
     ./users.nix
     ./packages.nix
-    #./pkgs/wireguard.nix
 
     ../../modules/cyber
     ../../modules/common.nix
