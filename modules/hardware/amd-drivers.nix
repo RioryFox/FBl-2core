@@ -13,7 +13,10 @@ in {
   };
 
   config = mkIf cfg.enable {
-    systemd.tmpfiles.rules = ["L+    /opt/rocm/hip   -    -    -     -    ${pkgs.rocmPackages.clr}"];
+    systemd.tmpfiles.rules = [
+      "L+    /opt/rocm/hip   -    -    -     -    ${pkgs.rocmPackages.clr}"
+      "w /sys/devices/system/cpu/cpufreq/boost - - - - 0"
+    ];
     services.xserver.videoDrivers = ["amdgpu"];
 
     # OpenGL
