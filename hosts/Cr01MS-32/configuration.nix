@@ -52,6 +52,7 @@ in
 
     ../../modules/programs/vscodium.nix
     ../../modules/programs/steam.nix
+    ../../modules/programs/mangohud.nix
   ];
 
   boot.loader.systemd-boot.enable = true;
