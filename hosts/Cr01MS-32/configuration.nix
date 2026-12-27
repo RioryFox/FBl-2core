@@ -23,7 +23,7 @@ in
     ../../modules/services/nix-serve.nix
     ../../modules/services/ollama.nix
     ../../modules/services/open-webui.nix
-    #../../modules/services/suricata.nix
+    ../../modules/services/suricata.nix
     #../../modules/services/comfyui.nix
     ../../modules/services/authentik.nix
     ../../modules/services/fail2ban.nix
