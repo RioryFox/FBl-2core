@@ -154,6 +154,7 @@ in
   environment.systemPackages = with pkgs; [
     smartmontools
     vulkan-tools
+    suricata-update
   ];
 
   system.stateVersion = "26.11";
