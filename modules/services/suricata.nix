@@ -32,4 +32,12 @@
       };
     };
   };
+
+  systemd.services.suricata-update.preStart = ''
+    mkdir -p /var/lib/suricata/update/sources
+    cat > /var/lib/suricata/update/sources/stamus-lateral-local.yaml <<'EOF'
+    source: stamus/lateral-local
+    url: file:///var/lib/suricata/local-sources/stamus-lateral-rules.tar.gz
+    EOF
+  '';
 } 
