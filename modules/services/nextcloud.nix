@@ -56,7 +56,7 @@ in
 
   services.nextcloud = {
     enable = true;
-    package = pkgs.nextcloud34; #need to upgrade to 34 or hier
+    package = pkgs.nextcloud33; #need to upgrade to 34 or hier
     hostName = address;
     datadir = nextcloudData;
     database.createLocally = true;
@@ -65,7 +65,7 @@ in
     fastcgiTimeout = 900;
 
     extraApps = {
-      inherit (pkgs.nextcloud34Packages.apps) spreed;
+      inherit (pkgs.nextcloud33Packages.apps) spreed;
     };
     extraAppsEnable = true;
     appstoreEnable = true;
