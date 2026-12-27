@@ -52,6 +52,8 @@ in
   };
 
   systemd.services."podman-metube".unitConfig = {
+    after = [ "network-online.target" ];
+    wants = [ "network-online.target" ];
     RequiresMountsFor = [ cloudMount02 ];
     ConditionPathIsMountPoint = cloudMount02;
   };
