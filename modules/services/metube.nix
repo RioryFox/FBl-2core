@@ -23,7 +23,10 @@ in
     before = [ "podman-metube.service" ];
     requiredBy = [ "podman-metube.service" ];
     unitConfig.RequiresMountsFor = [ cloudMount02 ];
-    serviceConfig.Type = "oneshot";
+    serviceConfig = {
+      RemainAfterExit = true;
+      Type = "oneshot";
+    };
     script = ''
       ${pkgs.coreutils}/bin/install -d -m 2775 -o root -g users ${downloadRoot}
       ${pkgs.coreutils}/bin/install -d -m 2775 -o root -g users ${downloadRoot}/.tmp
