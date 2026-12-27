@@ -16,6 +16,11 @@
           interface = config.fbl.network.interfaces.cr01Lan;
         }
       ];
+      app-layer.protocols = {
+        modbus.detection-enabled = "yes";
+        dnp3.detection-enabled = "yes";
+        enip.detection-enabled = "yes";
+      };
       vars = {
         address-groups.HOME_NET = config.fbl.network.lan.cidr;
         port-groups = {
