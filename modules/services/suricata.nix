@@ -5,7 +5,6 @@
     enable = true;
     enabledSources = [
       "et/open"
-      "stamus/lateral-local"
     ];
     settings = {
       classification-file = "${config.services.suricata.package}/etc/suricata/classification.config";
