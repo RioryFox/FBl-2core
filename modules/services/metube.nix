@@ -51,11 +51,13 @@ in
     };
   };
 
-  systemd.services."podman-metube".unitConfig = {
+  systemd.services."podman-metube" = {
     after = [ "network-online.target" ];
     wants = [ "network-online.target" ];
-    RequiresMountsFor = [ cloudMount02 ];
-    ConditionPathIsMountPoint = cloudMount02;
+    unitConfig = {
+      RequiresMountsFor = [ cloudMount02 ];
+      ConditionPathIsMountPoint = cloudMount02;
+    };
   };
 
   networking.firewall.interfaces.${lanInterface}.allowedTCPPorts =
