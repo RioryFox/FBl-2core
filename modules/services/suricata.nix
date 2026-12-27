@@ -6,6 +6,8 @@
     enabledSources = [
       #"et/open"
       #"stamus/lateral-local"
+      #ptrules/open
+      #abuse.ch/sslbl-blacklist
     ];
     settings = {
       classification-file = "${config.services.suricata.package}/etc/suricata/classification.config";
