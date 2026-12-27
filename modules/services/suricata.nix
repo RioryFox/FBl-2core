@@ -6,7 +6,7 @@
     enabledSources = [
       #"et/open"
       #"stamus/lateral-local"
-      "ptrules/open"
+      #"ptrules/open"
       #"abuse.ch/sslbl-blacklist"
     ];
     settings = {
