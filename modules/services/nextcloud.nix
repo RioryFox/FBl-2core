@@ -56,7 +56,7 @@ in
 
   services.nextcloud = {
     enable = true;
-    package = pkgs.nextcloud35; #need to upgrade to 34 or hier
+    package = pkgs.nextcloud35;
     hostName = address;
     datadir = nextcloudData;
     database.createLocally = true;
